@@ -23,17 +23,17 @@
 	</a>
 </div>
 
-## Current Roles
+## Current Role
 
 | Organization | Role | Focus |
 | --- | --- | --- |
 | [RightFiber](https://www.rightfiber.com/) | Web & Digital Experience Developer | Building React applications and customer-facing journeys for the RightFiber web experience. |
-| [Conduit](https://conduit.market/) | Product Engineer | Building marketplace and merchant experiences for open-source commerce on Nostr with Bitcoin and Lightning. |
 
 ## Earlier Product Work
 
 | Product | Contribution |
 | --- | --- |
+| [Conduit](https://conduit.market/) | Worked as a Product Engineer, building marketplace and merchant workflows for open-source commerce on Nostr with Bitcoin and Lightning. |
 | Satmo | Built Lightning payment integrations for WooCommerce, Wix, and Shopify, including merchant checkout flows and Phoenixd-backed payment services. |
 | OLM Foods / RightBytes | Led development of food-ordering experiences for customers and stores, including kiosks, digital signage, payment and delivery integrations; also built B2B ordering tools with WooCommerce. |
 
